@@ -8,10 +8,15 @@ public class FizzBuzz {
     public static boolean isBuzz(int n){
         return n%5 == 0;
     }
+    public static boolean isFizzBuzz(int n) {
+        return n % 15 == 0;
+    }
 
     // convert
     public static String convert(int n) {
-
+        if (isFizzBuzz(n)) {
+            return "FizzBuzz";
+        }
         if (isFizz(n)) {
             return "Fizz";
         }

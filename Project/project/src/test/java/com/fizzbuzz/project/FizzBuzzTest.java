@@ -10,7 +10,7 @@ class FizzBuzzTest {
 	void isFizz(){	
 		assertTrue(FizzBuzz.isFizz(3));
 	}
-
+	  
 	@Test
 	void isBuzz(){
 		assertTrue(FizzBuzz.isBuzz(5));
@@ -27,12 +27,12 @@ class FizzBuzzTest {
 		assertFalse(FizzBuzz.isBuzz(7));
         assertFalse(FizzBuzz.isFizzBuzz(7));
 	}
-
+	
 	@Test 
 	void convertFizz(){
 		assertEquals("Fizz", FizzBuzz.convert(3));
 	}
-
+	 
 	@Test
 	void convertBuzz(){
 		assertEquals("Buzz", FizzBuzz.convert(5));
@@ -47,4 +47,5 @@ class FizzBuzzTest {
 	void convertOtherNumbers(){
 		assertEquals("7", FizzBuzz.convert(7));
 	}
+	
 }

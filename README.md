@@ -15,7 +15,7 @@
 ## สมาชิกในทีม
 | ชื่อ-สกุล | รหัสนักศึกษา | Branch | หน้าที่ |
 |---|---|---|---|
-| นายพีรพล แก้วเจริญสันติสุข | 673380287-8 | peerapol_2878 | FizzRule (หาร 3) |
+| นายพีรพล แก้วเจริญสันติสุข | 673380287-8 | Peerapol_2878 | FizzRule (หาร 3) |
 | นายปุณยวีร์ แทนคำ   | 673380282-8 | Poonyawee_2828 | BuzzRule (หาร 5) |
 | นายพงศพัศ เลบ้านแท่น | 673380283-6  | Pongsapat_2836 | FizzBuzzRule (หาร 15) |
 | นายพีรพัฒน์ แท่นประยุทธ | 673380288-6 | Peerapat_2886 | รวมระบบ (FizzBuzz, Main) และดูแล repo |
@@ -24,11 +24,26 @@
 ```
 ├ README.md
 ├ AboutMyTeam/
-│   └ TeamWorkflow.md      # รายละเอียดทีมและวิธีทำงานร่วมกัน
+│   └ TeamWorkflow.md
 └ Project/
-    ├ pom.xml
-    └ src/
-        ├ main/java/       # FizzRule, BuzzRule, FizzBuzzRule, FizzBuzz, Main
-        └ test/java/       # JUnit tests
+    └ project/
+        ├ pom.xml
+        ├ mvnw
+        ├ mvnw.cmd
+        ├ .mvn/
+        │   └ wrapper/
+        │       └ maven-wrapper.properties
+        └ src/
+            ├ main/
+            │   ├ java/com/fizzbuzz/project/
+            │   │   ├ FizzBuzz.java
+            │   │   ├ Main.java
+            │   │   └ ProjectApplication.java
+            │   └ resources/
+            │       └ application.properties
+            └ test/
+                └ java/com/fizzbuzz/project/
+                    ├ FizzBuzzTest.java
+                    └ ProjectApplicationTests.java
 ```
 
